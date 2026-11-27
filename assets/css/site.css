@@ -274,6 +274,9 @@ p { color: var(--muted); margin: 0; }
   border-right: 1px solid var(--white-line);
 }
 .stat:last-child { border-right: 0; }
+.stat-links { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 4px; }
+.stat-links a { color: var(--muted); text-decoration: underline; text-decoration-color: var(--white-line); text-underline-offset: 4px; transition: color .2s; }
+.stat-links a:hover, .stat-links a:focus-visible { color: var(--gold-bright); }
 .stat strong {
   display: block;
   color: var(--text);
